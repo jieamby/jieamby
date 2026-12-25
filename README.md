@@ -3,19 +3,16 @@
 👋 Hi, I'm Yahman
 Full-Stack Developer
 
-Frontend • Backend • DevOps • Mobile • Operational
+Frontend • Backend • Mobile • Operational
 
 </div>
 
 ## 🛠 Tech Focus
 
 <div align="center">
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jieamby&layout=compact)
-
 ### Languages & Technologies from GitHub
 
-<img src="https://stats-github-readme.vercel.app/api/top-langs/?username=jieamby&layout=compact" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jieamby&layout=compact)
 
 </div>
 
