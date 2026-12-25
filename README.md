@@ -11,7 +11,7 @@ Frontend • Backend • DevOps • Mobile • Operational
 
 <div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jieamby&layout=compact)
 
 ### Languages & Technologies from GitHub
 
