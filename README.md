@@ -10,8 +10,10 @@ Frontend • Backend • Mobile • Operational
 ## 🛠 Tech Focus
 
 <div align="center">
-Languages & Technologies from GitHub<span></span>
+  
+Languages & Technologies from GitHub
 
+  
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jieamby&layout=compact)
 
 </div>
